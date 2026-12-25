@@ -13,7 +13,6 @@ University project for an Artificial Intelligence course.
 - [Results](#results)
 - [Running the game](#running-the-game)
 - [Project structure](#project-structure)
-- [Known limitations](#known-limitations)
 - [What this project taught](#what-this-project-taught)
 
 ## Overview
